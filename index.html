@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contador de Vogais e Consoantes</title>
+  </head>
+
+  <body class="bg-slate-100">
+    <main class="max-w-4xl mx-auto px-4 py-10">
+      <h1 class="text-3xl font-bold text-center mb-8">
+        Contador de Vogais e Consoantes
+      </h1>
+      <p class="text-center text-gray-600 mb-6">
+        Digite um texto no campo abaixo para contar o número de vogais, consoantes,
+        palavras, caracteres e espaços. O resultado será exibido em tempo real
+        conforme você digita.
+      </p>
+
+      <textarea
+        id="inputText"
+        placeholder="Digite seu texto aqui..."
+        class="w-full h-48 p-4 border border-slate-300 rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      ></textarea>
+
+      <div class="flex justify-end mt-4">
+      <button
+        id="btnLimpar"
+        class="mt-4 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg transition"
+      >
+        Limpar
+      </button>
+      </div>
+
+      <section
+        id="resultados"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 mt-8"
+      >
+      
+        <div class="bg-white p-4 rounded-lg shadow">
+          <h2 class="text-sm text-gray-500">Vogais</h2>
+
+          <p id="vogais" class="text-3xl font-bold">0</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow">
+          <h2 class="text-sm text-gray-500">Consoantes</h2>
+
+          <p id="consoantes" class="text-3xl font-bold">0</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow">
+          <h2 class="text-sm text-gray-500">Palavras</h2>
+
+          <p id="palavras" class="text-3xl font-bold">0</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow">
+          <h2 class="text-sm text-gray-500">Caracteres</h2>
+
+          <p id="caracteres" class="text-3xl font-bold">0</p>
+        </div>
+
+        <div class="bg-white p-4 rounded-lg shadow">
+          <h2 class="text-sm text-gray-500">Espaços</h2>
+
+          <p id="espacos" class="text-3xl font-bold">0</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
